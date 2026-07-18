@@ -34,6 +34,14 @@ export function ContactSection() {
           LinkedIn
         </a>
         <a
+          href="/Amanjot_Singh_Resume.pdf"
+          target="_blank"
+          rel="noreferrer"
+          className="rounded-full bg-cyan-500 px-5 py-3 font-medium text-slate-950 transition hover:bg-cyan-400"
+        >
+          View Resume
+        </a>
+        <a
           href="https://leetcode.com/u/amanjot1801/"
           target="_blank"
           rel="noreferrer"
